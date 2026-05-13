@@ -1,0 +1,1380 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "sentiment_response",
+    "schema": {
+      "strict": true,
+      "additionalProperties": false,
+      "required": [
+        "Customer Support",
+        "Sales / Renewal",
+        "Compliance / Audit",
+        "Incident Response",
+        "Product Planning"
+      ],
+      "type": "object",
+      "properties": {
+        "Customer Support": {
+          "type": "object",
+          "properties": {
+            "type": "object",
+            "required": [
+              "internal",
+              "customer"
+            ],
+            "internal": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "customer": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Sales / Renewal": {
+          "type": "object",
+          "properties": {
+            "type": "object",
+            "required": [
+              "internal",
+              "customer"
+            ],
+            "internal": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "customer": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Compliance / Audit": {
+          "type": "object",
+          "properties": {
+            "type": "object",
+            "required": [
+              "internal",
+              "customer"
+            ],
+            "internal": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "customer": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Incident Response": {
+          "type": "object",
+          "properties": {
+            "type": "object",
+            "required": [
+              "internal",
+              "customer"
+            ],
+            "internal": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "customer": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Product Planning": {
+          "type": "object",
+          "properties": {
+            "type": "object",
+            "required": [
+              "internal",
+              "customer"
+            ],
+            "internal": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "customer": {
+              "type": "object",
+              "required": [
+                "Detect",
+                "Protect",
+                "Identity",
+                "Comply (v1/v2)"
+              ],
+              "properties": {
+                "Detect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Protect": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Identity": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                },
+                "Comply (v1/v2)": {
+                  "type": "object",
+                  "required": [
+                    "sentiment",
+                    "strengths",
+                    "weaknesses"
+                  ],
+                  "properties": {
+                    "sentiment": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sentiment score between 0 and 1. If no transcripts are available in a category, set the sentiment score to 0"
+                    },
+                    "strengths": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment positively. Leave empty if none."
+                      }
+                    },
+                    "weaknesses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "items influencing sentiment negatively. Leave empty if none."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
